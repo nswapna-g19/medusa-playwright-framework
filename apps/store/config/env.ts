@@ -10,4 +10,7 @@ export const env = {
   backendUrl: process.env.BACKEND_URL ?? 'http://localhost:9000',
   country: process.env.COUNTRY ?? 'it',
   publishableKey: process.env.PUBLISHABLE_KEY ?? '',
+
+  shopperEmail : process.env.EMAIL ?? '',
+  shopperPassword : process.env.PASSWORD ?? '',
 };
