@@ -23,7 +23,13 @@ export class LoginPage{
         await this.email.fill(shopperEmail);
         await this.password.fill(shopperPassword);
         await this.signInBtn.click();
+        await this.page.waitForURL(`/${env.country}/account`);
     }
+
+    // async navigateToStorefront(){
+    //     await this.page.goto(`/${env.country}`);
+    //     await this.page.waitForURL(`/${env.country}`);
+    // }
   
 
 }
